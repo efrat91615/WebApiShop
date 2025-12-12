@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UKrMY7AwUA0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user1\\Desktop\\לימודים\\WebApiShop\\WebApiShop\\WebApiShop.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user1\\.nuget\\packages\\zxcvbn-core\\8.0.0-beta0002\\zxcvbn-core.8.0.0-beta0002.nupkg.sha512"
+  ],
+  "logs": []
+}

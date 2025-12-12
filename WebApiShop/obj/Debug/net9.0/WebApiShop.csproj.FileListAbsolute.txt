@@ -1,0 +1,233 @@
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+M:\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-ml7dqe2eh0.gz
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-pq00q72fb5.gz
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-ml7dqe2eh0.gz
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-pq00q72fb5.gz
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+E:\מסלול\י''ד\מחצית א\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-5jfujp2n1s.gz
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+M:\WebApi\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-h8u2xgdkrz.gz
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-h8u2xgdkrz.gz
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-ml7dqe2eh0.gz
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-pq00q72fb5.gz
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.dll
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.dll
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.dll
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.pdb
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.pdb
+E:\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.pdb
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.AssemblyReference.cache
+E:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.Up2Date
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\zxcvbn-core.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.dll
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.pdb
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.pdb
+M:\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.pdb
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.AssemblyReference.cache
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-h8u2xgdkrz.gz
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.Up2Date
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-3qaiw1mitt.gz
+M:\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-9gqfqgeezu.gz
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\zxcvbn-core.dll
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.dll
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.dll
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.dll
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.pdb
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.pdb
+D:\API\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.pdb
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.AssemblyReference.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-h8u2xgdkrz.gz
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-3qaiw1mitt.gz
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-9gqfqgeezu.gz
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.Up2Date
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+D:\API\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\appsettings.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.runtime.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.staticwebassets.endpoints.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.exe
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.deps.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.runtimeconfig.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\WebApiShop.pdb
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\zxcvbn-core.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Services.pdb
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Entities.pdb
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\bin\Debug\net9.0\Repositories.pdb
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.AssemblyReference.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.AssemblyInfo.cs
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\scopedcss\bundle\WebApiShop.styles.css
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\i3z98l6mnl-xvfo21n9sz.gz
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\zpbkqbrye9-h8u2xgdkrz.gz
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\nynb8sdqzf-3qaiw1mitt.gz
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.csproj.Up2Date
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\refint\WebApiShop.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.pdb
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\WebApiShop.genruntimeconfig.cache
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\ref\WebApiShop.dll
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\obj\Debug\net9.0\compressed\t1cr4o7721-5wnih63zpx.gz

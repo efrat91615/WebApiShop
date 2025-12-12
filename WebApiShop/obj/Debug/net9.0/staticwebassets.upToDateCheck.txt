@@ -1,0 +1,8 @@
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\wwwroot\NewFolder2\page2.html
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\wwwroot\page1.html
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\wwwroot\page1.js
+C:\Users\user1\Desktop\לימודים\WebApiShop\WebApiShop\wwwroot\NewFolder2\page2.js
+wwwroot\NewFolder2\page2.html
+wwwroot\NewFolder2\page2.js
+wwwroot\page1.html
+wwwroot\page1.js
